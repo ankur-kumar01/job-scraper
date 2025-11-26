@@ -1,0 +1,52 @@
+2025-11-14 00:20:05,660 - INFO - Initializing IndeedScraper (anti-block mode)
+2025-11-14 00:20:05,661 - INFO - Starting Chrome (headless=True) UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 profile=C:\Users\Ankur\AppData\Local\Google\Chrome\User Data
+2025-11-14 00:20:05,662 - INFO - ====== WebDriver manager ======
+2025-11-14 00:20:07,236 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-14 00:20:08,389 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-14 00:20:09,384 - INFO - Driver [C:\Users\Ankur\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-14 00:22:34,872 - INFO - Initializing IndeedScraper (anti-block mode)
+2025-11-14 00:22:34,873 - INFO - Starting Chrome (headless=False) UA=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36 profile=C:\Users\Ankur\AppData\Local\Google\Chrome\User Data
+2025-11-14 00:22:34,873 - INFO - ====== WebDriver manager ======
+2025-11-14 00:22:36,271 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-14 00:22:37,213 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-14 00:22:38,119 - INFO - Driver [C:\Users\Ankur\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-14 00:24:16,649 - INFO - Initializing IndeedScraper (anti-block mode)
+2025-11-14 00:24:16,650 - INFO - Starting Chrome (headless=False) UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 profile=C:\Users\Ankur\AppData\Local\Google\Chrome\User Data
+2025-11-14 00:24:16,650 - INFO - ====== WebDriver manager ======
+2025-11-14 00:24:18,006 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-14 00:24:19,018 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-14 00:24:19,950 - INFO - Driver [C:\Users\Ankur\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-14 00:26:16,049 - INFO - Initializing IndeedScraper (anti-block mode)
+2025-11-14 00:26:16,049 - INFO - Starting Chrome (headless=False) UA=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 profile=None
+2025-11-14 00:26:16,050 - INFO - ====== WebDriver manager ======
+2025-11-14 00:26:17,341 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-14 00:26:18,296 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-14 00:26:19,218 - INFO - Driver [C:\Users\Ankur\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-14 00:26:21,264 - INFO - Config loaded: industries=34 skills=180 benefits=51
+2025-11-14 00:26:21,264 - INFO - Searching for 'Web Developer' in 'delhi' (max 50)
+2025-11-14 00:26:21,265 - INFO - Loading page 1 -> https://in.indeed.com/jobs?q=Web+Developer&start=0&l=delhi
+2025-11-14 00:26:55,402 - ERROR - CAPTCHA or additional verification detected
+2025-11-14 00:27:11,150 - INFO - Loading page 1 -> https://in.indeed.com/jobs?q=Web+Developer&start=0&l=delhi
+2025-11-14 00:27:32,556 - ERROR - CAPTCHA or additional verification detected
+2025-11-14 00:27:32,556 - ERROR - Multiple failures / CAPTCHA detected - stopping search
+2025-11-14 00:27:32,557 - INFO - Search complete: found 0 jobs
+2025-11-14 00:27:38,959 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002483235F750>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/acbbbd6ed8fcb79733c742759330d613
+2025-11-14 00:27:43,004 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002483235FB10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/acbbbd6ed8fcb79733c742759330d613
+2025-11-14 00:27:47,049 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002483233FBB0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/acbbbd6ed8fcb79733c742759330d613
+2025-11-14 00:28:41,674 - INFO - Initializing IndeedScraper (anti-block mode)
+2025-11-14 00:28:41,674 - INFO - Starting Chrome (headless=False) UA=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.0 Safari/605.1.15 profile=None
+2025-11-14 00:28:41,675 - INFO - ====== WebDriver manager ======
+2025-11-14 00:28:43,041 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-14 00:28:43,992 - INFO - Get LATEST chromedriver version for google-chrome
+2025-11-14 00:28:44,937 - INFO - Driver [C:\Users\Ankur\.wdm\drivers\chromedriver\win64\142.0.7444.162\chromedriver-win32/chromedriver.exe] found in cache
+2025-11-14 00:28:46,858 - INFO - Config loaded: industries=34 skills=180 benefits=51
+2025-11-14 00:28:46,859 - INFO - Searching for 'Web Developer' in 'Delhi' (max 50)
+2025-11-14 00:28:46,859 - INFO - Loading page 1 -> https://in.indeed.com/jobs?q=Web+Developer&start=0&l=Delhi
+2025-11-14 00:29:13,839 - ERROR - CAPTCHA or additional verification detected
+2025-11-14 00:29:26,005 - INFO - Loading page 1 -> https://in.indeed.com/jobs?q=Web+Developer&start=0&l=Delhi
+2025-11-14 00:29:48,553 - ERROR - CAPTCHA or additional verification detected
+2025-11-14 00:29:48,554 - ERROR - Multiple failures / CAPTCHA detected - stopping search
+2025-11-14 00:29:48,554 - INFO - Search complete: found 0 jobs
+2025-11-14 00:29:54,935 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001CCBBB1F750>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/b2ec9aabc96edfb61d809c7771e6a6cb
+2025-11-14 00:29:58,987 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001CCBBB1FB10>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/b2ec9aabc96edfb61d809c7771e6a6cb
+2025-11-14 00:30:03,043 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000001CCBBAFFBB0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/b2ec9aabc96edfb61d809c7771e6a6cb
